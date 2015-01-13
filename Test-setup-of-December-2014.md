@@ -23,6 +23,15 @@ Setup:
 ------
 The AliceO2Group/AliceO2/dev branch needs to be merged with Alexeys code
 
+Additional comment from Alexey:
+>
+The linked branch (cluster2tracker) varies slightly from my main development branch (FLP2EPN-distributed).
+The difference is that in the FLP2EPN-distributed branch the data flow is triggered by the sampler, which is sending only a synchronizing signal, not the data. The data is created in the FLP to reduce load on the test setup and simplify a little for the tests). Also sampler has some other functionality that I am adding right now for timing tests. For example, measuring the round trip time from sampler to EPN - EPN sends a signal back to sampler when all timeframe parts are collected. This would be otherwise difficult to measure in a distributed setup without clock sync.
+>
+>
+In the cluster2tracker branch I modified this setup so that the FLP receives the data, in this case from the tracker, and not just the signal.
+
+
     git remote add https://github.com/rbx/AliceO2
     git branch --track cluster2tracker rbx/cluster2tracker
     git checkout cluster2tracker
