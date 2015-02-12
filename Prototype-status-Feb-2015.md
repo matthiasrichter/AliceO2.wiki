@@ -1,0 +1,1 @@
+As of Feb 11 2015, the feature branches for the FLP-EPN distribution setup (Alexey) and the TPC data processing (Matthias) have been fully merged to AliceO2/dev.
