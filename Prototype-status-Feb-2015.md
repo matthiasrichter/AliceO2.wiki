@@ -34,6 +34,7 @@ Configuration of the processing hierarchy
 Both scripts can be edited in the first section to define the number of FLP and EPN devices, and the number of cluster publishers on the FLP nodes. The number of FLP devices has to match the number of FLP nodes needed for the cluster publishing. E.g. for publishing the full TPC (slices 0 to 35) with 1 publisher per FLP node one needs 36 FLP devices, with 4 publishers per FLP node one needs 9 FLP devices.
 
 launch-flp-epn.sh
+
     ###################################################################
     # global settings
     number_of_flps=36
@@ -46,6 +47,7 @@ launch-flp-epn.sh
     rundir=`pwd`
 
 cluster-relay-to-tracker.sh
+
     ###################################################################
     # global settings
     runno=167808
