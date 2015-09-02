@@ -19,6 +19,14 @@ Installation procedure for a minimal set of FairSoft packages, FairRoot and DDS 
 ##### Alice Software setup
     source ~/src/AliceSoftware/alice-env.sh -m aliroot=master
 
+    Using config file /home/richterm/src/AliceSoftware/alice-env.conf
+    ALICE software directory is /home/richterm/src/AliceSoftware
+      AliEn          /home/richterm/src/AliceSoftware/alien/api
+      ROOT           /home/richterm/src/AliceSoftware/root/v5-34-32/inst
+      Geant3         /home/richterm/src/AliceSoftware/geant3/v2-0/inst
+      AliRoot Core   /home/richterm/src/AliceSoftware/aliroot/master/inst
+      AliPhysics     /home/richterm/src/AliceSoftware/aliphysics/master/inst
+
 ##### FairRoot
     git clone https://github.com/matthiasrichter/FairRoot.git
     cd FairRoot
@@ -37,14 +45,6 @@ Installation procedure for a minimal set of FairSoft packages, FairRoot and DDS 
     make -j $MJ install
 
 ##### AliceO2
-    Using config file /home/richterm/src/AliceSoftware/alice-env.conf
-    ALICE software directory is /home/richterm/src/AliceSoftware
-      AliEn          /home/richterm/src/AliceSoftware/alien/api
-      ROOT           /home/richterm/src/AliceSoftware/root/v5-34-32/inst
-      Geant3         /home/richterm/src/AliceSoftware/geant3/v2-0/inst
-      AliRoot Core   /home/richterm/src/AliceSoftware/aliroot/master/inst
-      AliPhysics     /home/richterm/src/AliceSoftware/aliphysics/master/inst
-
     source $SIMPATH/DDS_env.sh
 
     cmake -DCMAKE_INSTALL_PREFIX=/home/richterm/src/AliceO2/debug_2015-09-01 -DCMAKE_BUILD_TYPE=Debug -DUSE_DIFFERENT_COMPILER=TRUE -DGEANT3_PATH=$GEANT3DIR -DBOOST_ROOT=$SIMPATH ..
