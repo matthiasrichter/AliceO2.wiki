@@ -11,6 +11,7 @@ Attempt to install a minimal set of FairSoft packages and FairRoot together with
 - using repo `https://github.com/matthiasrichter/AliceO2.git`
 - using Alice Software setup `alice-env.sh` from [D. Berzano](https://dberzano.github.io/alice/install-aliroot/manual/#configure_your_shell_environment)
 
+#### Commands
     source src/AliceSoftware/alice-env.sh -m aliroot=master
 
     Using config file /home/richterm/src/AliceSoftware/alice-env.conf
