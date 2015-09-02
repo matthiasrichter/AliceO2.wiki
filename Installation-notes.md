@@ -8,11 +8,12 @@ Attempt to install a minimal set of FairSoft packages and FairRoot together with
 - AliceO2 cmake fails in module Generators because PYTHIA8_INCLUDE_DIR is required
 
 ### Installation
+- root has been omitted from the FairSoft installation by commenting the corresponding lines in `configure.sh`
 - using repo `https://github.com/matthiasrichter/AliceO2.git`
 - using Alice Software setup `alice-env.sh` from [D. Berzano](https://dberzano.github.io/alice/install-aliroot/manual/#configure_your_shell_environment)
 
 #### Commands
-    source src/AliceSoftware/alice-env.sh -m aliroot=master
+    source ~/src/AliceSoftware/alice-env.sh -m aliroot=master
 
     Using config file /home/richterm/src/AliceSoftware/alice-env.conf
     ALICE software directory is /home/richterm/src/AliceSoftware
