@@ -1,3 +1,5 @@
+[[2015-09-01]]
+
 ## 2015-09-01
 Attempt to install a minimal set of FairSoft packages and FairRoot together with an AliRoot installation including Root, Geant3, AliRoot core , and AliPhysics.
 
