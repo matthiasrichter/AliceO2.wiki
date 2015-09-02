@@ -2,7 +2,7 @@
 <!--[2015-08-01](#2015-08-01)-->
 
 ## 2015-09-01
-Attempt to install a minimal set of FairSoft packages and FairRoot together with an AliRoot installation including Root, Geant3, AliRoot core , and AliPhysics.
+Installation procedure for a minimal set of FairSoft packages, FairRoot and DDS together with an AliRoot installation including Root, Geant3, AliRoot core , and AliPhysics.
 
 ### Issues
 - FairRoot installation fails if the FairSoft packages have been installed in 'reco only' mode, fix is provided in https://github.com/matthiasrichter/FairRoot, and a corresponding pull request has been opened https://github.com/FairRootGroup/FairRoot/pull/191
@@ -26,5 +26,6 @@ Attempt to install a minimal set of FairSoft packages and FairRoot together with
       AliRoot Core   /home/richterm/src/AliceSoftware/aliroot/master/inst
       AliPhysics     /home/richterm/src/AliceSoftware/aliphysics/master/inst
 
+    source $SIMPATH/DDS_env.sh
 
     cmake -DCMAKE_INSTALL_PREFIX=/home/richterm/src/AliceO2/debug_2015-09-01 -DCMAKE_BUILD_TYPE=Debug -DUSE_DIFFERENT_COMPILER=TRUE -DGEANT3_PATH=$GEANT3DIR -DBOOST_ROOT=$SIMPATH ..
