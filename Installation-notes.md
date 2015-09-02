@@ -16,8 +16,27 @@ Installation procedure for a minimal set of FairSoft packages, FairRoot and DDS 
 - using Alice Software setup `alice-env.sh` from [D. Berzano](https://dberzano.github.io/alice/install-aliroot/manual/#configure_your_shell_environment)
 
 #### Commands
+##### Alice Software setup
     source ~/src/AliceSoftware/alice-env.sh -m aliroot=master
 
+##### FairRoot
+    git clone https://github.com/matthiasrichter/FairRoot.git
+    cd FairRoot
+    mkdir build_for_alfa
+    cd build_for_alfa/
+    export SIMPATH=/home/richter/src/AliceO2/externals/2015-09-01
+    cmake -DCMAKE_INSTALL_PREFIX=$SIMPATH -DGEANT3_PATH=$GEANT3DIR ..
+    make -j $MJ install
+
+##### DDS
+    git clone https://github.com/FairRootGroup/DDS.git
+    cd DDS
+    mkdir build_for_alfa
+    cd build_for_alfa/
+    BOOST_ROOT=$SIMPATH cmake -DCMAKE_INSTALL_PREFIX=$SIMPATH  -C ../BuildSetup.cmake ..
+    make -j $MJ install
+
+##### AliceO2
     Using config file /home/richterm/src/AliceSoftware/alice-env.conf
     ALICE software directory is /home/richterm/src/AliceSoftware
       AliEn          /home/richterm/src/AliceSoftware/alien/api
