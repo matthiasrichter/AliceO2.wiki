@@ -1,4 +1,5 @@
 [2015-09-01](##2015-09-01)
+[2015-08-01](##2015-08-01)
 
 ## 2015-09-01
 Attempt to install a minimal set of FairSoft packages and FairRoot together with an AliRoot installation including Root, Geant3, AliRoot core , and AliPhysics.
@@ -27,3 +28,5 @@ Attempt to install a minimal set of FairSoft packages and FairRoot together with
 
 
     cmake -DCMAKE_INSTALL_PREFIX=/home/richterm/src/AliceO2/debug_2015-09-01 -DCMAKE_BUILD_TYPE=Debug -DUSE_DIFFERENT_COMPILER=TRUE -DGEANT3_PATH=$GEANT3DIR -DBOOST_ROOT=$SIMPATH ..
+
+## 2015-08-01
