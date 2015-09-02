@@ -5,4 +5,17 @@ Attempt to install a minimal set of FairSoft packages and FairRoot together with
 - FairRoot installation fails if the FairSoft packages have been installed in 'reco only' mode, fix is provided in https://github.com/matthiasrichter/FairRoot, and a corresponding pull request has been opened https://github.com/FairRootGroup/FairRoot/pull/191
 - FaiRoot needs to find Geant3, additional flag has been added to cmake find, same pull request, flag can be used `-DGEAT3_PATH=<path>`
 - AliceO2 cmake does not find boost unless `-DBOOST_ROOT=$SIMPATH` has been added
-- AliceO2 cmake fails in module Generators because PYTHIA8_INCLUDE_DIR is required 
+- AliceO2 cmake fails in module Generators because PYTHIA8_INCLUDE_DIR is required
+
+### Installation
+- using repo `https://github.com/matthiasrichter/AliceO2.git`
+- using Alice Software setup `alice-env.sh` from [D. Berzano](https://dberzano.github.io/alice/install-aliroot/manual/#configure_your_shell_environment)
+    source src/AliceSoftware/alice-env.sh -m aliroot=master
+
+    Using config file /home/richterm/src/AliceSoftware/alice-env.conf
+    ALICE software directory is /home/richterm/src/AliceSoftware
+      AliEn          /home/richterm/src/AliceSoftware/alien/api
+      ROOT           /home/richterm/src/AliceSoftware/root/v5-34-32/inst
+      Geant3         /home/richterm/src/AliceSoftware/geant3/v2-0/inst
+      AliRoot Core   /home/richterm/src/AliceSoftware/aliroot/master/inst
+      AliPhysics     /home/richterm/src/AliceSoftware/aliphysics/master/inst
