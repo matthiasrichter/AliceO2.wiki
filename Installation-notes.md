@@ -21,5 +21,5 @@ Attempt to install a minimal set of FairSoft packages and FairRoot together with
       AliRoot Core   /home/richterm/src/AliceSoftware/aliroot/master/inst
       AliPhysics     /home/richterm/src/AliceSoftware/aliphysics/master/inst
 
-### Test
+
     cmake -DCMAKE_INSTALL_PREFIX=/home/richterm/src/AliceO2/debug_2015-09-01 -DCMAKE_BUILD_TYPE=Debug -DUSE_DIFFERENT_COMPILER=TRUE -DGEANT3_PATH=$GEANT3DIR -DBOOST_ROOT=$SIMPATH ..
