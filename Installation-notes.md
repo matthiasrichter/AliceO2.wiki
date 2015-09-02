@@ -11,7 +11,6 @@ Attempt to install a minimal set of FairSoft packages and FairRoot together with
 - using repo `https://github.com/matthiasrichter/AliceO2.git`
 - using Alice Software setup `alice-env.sh` from [D. Berzano](https://dberzano.github.io/alice/install-aliroot/manual/#configure_your_shell_environment)
 
-
     source src/AliceSoftware/alice-env.sh -m aliroot=master
 
     Using config file /home/richterm/src/AliceSoftware/alice-env.conf
@@ -21,3 +20,5 @@ Attempt to install a minimal set of FairSoft packages and FairRoot together with
       Geant3         /home/richterm/src/AliceSoftware/geant3/v2-0/inst
       AliRoot Core   /home/richterm/src/AliceSoftware/aliroot/master/inst
       AliPhysics     /home/richterm/src/AliceSoftware/aliphysics/master/inst
+
+    cmake -DCMAKE_INSTALL_PREFIX=/home/richterm/src/AliceO2/debug_2015-09-01 -DCMAKE_BUILD_TYPE=Debug -DUSE_DIFFERENT_COMPILER=TRUE -DGEANT3_PATH=$GEANT3DIR -DBOOST_ROOT=$SIMPATH ..
