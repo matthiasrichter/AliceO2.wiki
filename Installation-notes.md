@@ -12,7 +12,8 @@ Installation procedure for a minimal set of FairSoft packages, FairRoot and DDS 
 
 ### Installation
 - root has been omitted from the FairSoft installation by commenting the corresponding lines in `configure.sh`
-- aliroot is compiled with options `-DHLT_CUDA=ON -DCUDA_TOOLKIT_ROOT_DIR=/usr/local/cuda-5.5` in order to use the GPU tracker
+- aliroot is compiled with specific options in order to use the GPU tracker 
+  `-DHLT_CUDA=ON -DCUDA_TOOLKIT_ROOT_DIR=/usr/local/cuda-5.5`
 - using repo `https://github.com/matthiasrichter/AliceO2.git`
 - using Alice Software setup `alice-env.sh` from [D. Berzano](https://dberzano.github.io/alice/install-aliroot/manual/#configure_your_shell_environment)
 
